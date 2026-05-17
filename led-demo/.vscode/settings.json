@@ -1,0 +1,8 @@
+{
+    "go.toolsEnvVars": {
+      "GOROOT": "/Users/zzg/Library/Caches/tinygo/goroot-8bf2e7add186870baf47e57e63689e4425b995fb655e12c22bc62b4a3fab46e9",
+      "GOFLAGS": "-tags=tinygo.riscv,baremetal,linux,arm,tinygo.riscv32,esp32c3,esp,esp32c3_generic,tinygo,purego,osusergo,math_big_pure_go,gc.conservative,scheduler.tasks,serial.usb,tinygo.unicore",
+      "GOOS": "linux",
+      "GOARCH": "arm"
+    }
+}
